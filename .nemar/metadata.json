@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "FRL Wrist Control: Wrist Movement Decoding from Surface Electromyography",
-  "description": "This dataset comprises wrist-based surface electromyography (sEMG) recordings from 100 participants performing continuous cursor control via wrist flexion and extension movements. Synchronized motion capture provides ground-truth wrist angles, enabling evaluation of sEMG-based decoding of motor intent. The study demonstrates the feasibility of gesture-free, non-invasive neuromotor interfaces for human-computer interaction, with applications to AR/VR navigation and assistive control systems. Note: Raw data contains duplicate timestamps and irregular sampling in many sessions; post-processing includes duplicate removal and resampling to regular 2000 Hz intervals.",
-  "methods_description": "Participants wore a 16-channel sEMG wristband (sEMG-RD) on the dominant wrist while performing a target acquisition task involving continuous horizontal cursor control via wrist flexion/extension. Motion capture tracked wrist angles in real-time at 2000 Hz sampling rate using bipolar differential referencing. Participants navigated to visual targets and held position for 500ms. Data were post-processed to remove duplicate timestamps and resample to regular 2000 Hz intervals to address data quality issues.",
+  "description": "This dataset contains wrist-based surface electromyography (sEMG) recordings from 100 participants performing a 1D continuous cursor control task using wrist flexion and extension. Motion capture wrist angles provide ground truth for decoding wrist posture and movement. It supports research on gesture-free neuromotor interfaces and on predictive decoding of motor intent from sEMG.",
+  "methods_description": "Participants wore a 16-channel sEMG-RD wristband on the dominant wrist, sampled at 2000 Hz with bipolar differential referencing. Motion capture tracked wrist angles in real time while participants moved a horizontal cursor to targets and held for 500 ms. Duplicate timestamps were removed and signals resampled to a regular 2000 Hz.",
   "license": "CC-BY-NC 4.0",
   "authors": {
     "Patrick Kaifosh": {},
@@ -17,41 +17,29 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "motor control",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009048"
+      "term": "sEMG"
     },
     {
-      "term": "wrist movement",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014953"
+      "term": "wrist movement"
     },
     {
-      "term": "neural decoding"
+      "term": "neuromotor interface"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "sEMG"
-    },
-    {
-      "term": "cursor control"
+      "term": "motion capture"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41586-025-09255-w",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000107",
-      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=nm000107",
+      "identifier": "https://github.com/nemarDatasets/nm000107",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -61,9 +49,9 @@
       "relation_type": "IsIdenticalTo"
     },
     {
-      "identifier": "10.82901/nemar.nm000107",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "identifier": "https://nemar.org/dataset/nm000107",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -75,5 +63,16 @@
   "modalities": [
     "emg"
   ],
-  "source_hash": "a09eb232045041f8dc112c2f97131b23d87b607346e5a9a815e8d1389fb7dfdc"
+  "sizes": [
+    "26.78 GB (365 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".gitattributes",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "1ab16850750313a976b03423a5e76d0f765f881f767be45a1df5ef3971355684"
 }
